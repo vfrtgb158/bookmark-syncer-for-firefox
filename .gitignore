@@ -1,0 +1,25 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 依赖与构建产物
+node_modules/
+web-ext-artifacts/
+*.zip
+*.crx
+*.xpi
+dist/
+build/
+
+# 临时与调试文件
+*.log
+.check-tmp/
+.tmp/
+coverage/
+
+# 本地工具生成的目录
+.screenshots/
+.trae-html-share-packages/

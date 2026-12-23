@@ -1,0 +1,104 @@
+{
+  "CHECK_INPUT": {
+    "description": "",
+    "message": "请检查你的输入"
+  },
+  "GIST_NOT_FOUND": {
+    "description": "",
+    "message": "gist 不存在"
+  },
+  "NO_OPTIONS_MSG": {
+    "description": "",
+    "message": "配置为空，请先更新你的配置信息"
+  },
+  "OPTIONS_UPDATED": {
+    "description": "",
+    "message": "配置已更新"
+  },
+  "REMOTE_BOOKMARK_EMPTY_TIP": {
+    "description": "",
+    "message": "远端书签记录为空，请先同步本地书签至远端"
+  },
+  "SYNC_FROM_REMOTE_SUCCESS": {
+    "description": "",
+    "message": "远端书签已同步至本地"
+  },
+  "SYNC_PARTIAL_TIP": {
+    "description": "",
+    "message": "同步完成，但有 $COUNT$ 个条目未能写入",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "SYNC_FROM_REMOTE_WRN": {
+    "description": "",
+    "message": "确定要从远端（gists）同步书签？本地书签将被完全覆盖！"
+  },
+  "SYNC_TO_REMOTE_SUCCESS": {
+    "description": "",
+    "message": "本地书签已同步至远端"
+  },
+  "SYNC_TO_REMOTE_WRN": {
+    "description": "",
+    "message": "确定要同步书签到远端（gists）？远端书签将被完全覆盖！"
+  },
+  "cancel": {
+    "description": "",
+    "message": "取消"
+  },
+  "clear_local": {
+    "description": "",
+    "message": "清空本地书签"
+  },
+  "clear_local_confirm": {
+    "description": "",
+    "message": "你确定要清空本地书签吗？"
+  },
+  "clear_success": {
+    "description": "",
+    "message": "清除成功"
+  },
+  "confirm": {
+    "description": "",
+    "message": "确定"
+  },
+  "help": {
+    "description": "",
+    "message": "帮助/收藏"
+  },
+  "invalid_access_token": {
+    "description": "",
+    "message": "Bad credentials, access token 已失效，请重新配置"
+  },
+  "local_empty_confirm": {
+    "description": "",
+    "message": "本地书签似乎为空，仍然要上传并覆盖掉远端的书签吗？"
+  },
+  "remote_empty_confirm": {
+    "description": "",
+    "message": "远端书签似乎为空？仍然下载并覆盖掉本地的书签吗？"
+  },
+  "save": {
+    "description": "",
+    "message": "保存"
+  },
+  "setting": {
+    "description": "",
+    "message": "设置"
+  },
+  "sync_from_remote": {
+    "description": "",
+    "message": "同步书签到本地"
+  },
+  "sync_to_remote": {
+    "description": "",
+    "message": "同步书签到远端"
+  },
+  "tip": {
+    "description": "",
+    "message": "提示"
+  }
+}

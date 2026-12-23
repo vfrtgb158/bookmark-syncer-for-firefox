@@ -1,0 +1,104 @@
+{
+  "CHECK_INPUT": {
+    "description": "",
+    "message": "Please check your input"
+  },
+  "GIST_NOT_FOUND": {
+    "description": "",
+    "message": "gist not exists"
+  },
+  "NO_OPTIONS_MSG": {
+    "description": "",
+    "message": "no setting, please update your setting first"
+  },
+  "OPTIONS_UPDATED": {
+    "description": "",
+    "message": "setting updated"
+  },
+  "REMOTE_BOOKMARK_EMPTY_TIP": {
+    "description": "",
+    "message": "no remote bookmarks, please sync your local bookmarks to remote first"
+  },
+  "SYNC_FROM_REMOTE_SUCCESS": {
+    "description": "",
+    "message": "remote bookmarks have been downloaded to local"
+  },
+  "SYNC_PARTIAL_TIP": {
+    "description": "",
+    "message": "synced, but $COUNT$ items failed to write",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "SYNC_FROM_REMOTE_WRN": {
+    "description": "",
+    "message": "Are your sure to sync your bookmarks from remote(gists), local will be overrided entirely?"
+  },
+  "SYNC_TO_REMOTE_SUCCESS": {
+    "description": "",
+    "message": "local bookmarks have been uploaded to remote"
+  },
+  "SYNC_TO_REMOTE_WRN": {
+    "description": "",
+    "message": "Are your sure to sync your bookmarks to remote(gists), which will be overrided entirely?"
+  },
+  "cancel": {
+    "description": "",
+    "message": "Cancel"
+  },
+  "clear_local": {
+    "description": "",
+    "message": "Clear local bookmarks"
+  },
+  "clear_local_confirm": {
+    "description": "",
+    "message": "Are you sure to clear local bookmarks?"
+  },
+  "clear_success": {
+    "description": "",
+    "message": "Clear Success"
+  },
+  "confirm": {
+    "description": "",
+    "message": "OK"
+  },
+  "help": {
+    "description": "",
+    "message": "Help or Star"
+  },
+  "invalid_access_token": {
+    "description": "",
+    "message": "Bad credentials, access token is invalid, please update your setting"
+  },
+  "local_empty_confirm": {
+    "description": "",
+    "message": "Your local bookmarks seems empty, still upload and override remote?"
+  },
+  "remote_empty_confirm": {
+    "description": "",
+    "message": "Remote bookmarks seems empty, still download and override local's?"
+  },
+  "save": {
+    "description": "",
+    "message": "Save"
+  },
+  "setting": {
+    "description": "",
+    "message": "Setting"
+  },
+  "sync_from_remote": {
+    "description": "",
+    "message": "Sync from Remote"
+  },
+  "sync_to_remote": {
+    "description": "",
+    "message": "Sync to Remote"
+  },
+  "tip": {
+    "description": "",
+    "message": "Tip"
+  }
+}

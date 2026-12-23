@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bookmark-syncer</title>
+  <link rel="stylesheet" href="./ui.css">
+  <link rel="stylesheet" href="./popup.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h4 class="title">
+      <img src="../icon/32.png" alt="">
+      Bookmark Syncer
+    </h4>
+    <ul>
+      <li class="bs-btn" name="sync-from-remote">
+        <img src="../assets/img/download.svg" alt="">
+        <span data-i18n="sync-from-remote">同步书签到本地</span>
+      </li>
+      <li class="bs-btn" name="sync-to-remote">
+        <img src="../assets/img/upload.svg" alt="">
+        <span data-i18n="sync-to-remote">同步书签到远端</span>
+      </li>
+      <li class="bs-btn" name="clear-local">
+        <img src="../assets/img/remove.svg" alt="">
+        <span data-i18n="clear_local">清空本地书签</span>
+      </li>
+      <li class="bs-btn" name="show-options">
+        <img src="../assets/img/setting.svg" alt="">
+        <span data-i18n="setting">设置</span>
+      </li>
+      <li class="bs-btn" name="help">
+        <img src="../assets/img/help.svg" alt="">
+        <span data-i18n="help">帮助</span>
+      </li>
+    </ul>
+  </div>
+  <script src="./popup.js" type="module"></script>
+</body>
+</html>

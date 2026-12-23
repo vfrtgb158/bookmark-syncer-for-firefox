@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark Syncer For Firefox",
+  "version": "2.0.0",
+  "description": "A Firefox Extension for Bookmark Sync",
+  "default_locale": "en",
+  "author": "vzhyu@qq.com",
+  "homepage_url": "https://github.com/vfrtgb158/bookmark-syncer-for-firefox",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bookmark-syncer-for-firefo@firefox",
+      "strict_min_version": "115.0"
+    }
+  },
+  "icons": {
+    "16": "icon/16.png",
+    "32": "icon/32.png",
+    "48": "icon/48.png",
+    "128": "icon/128.png"
+  },
+  "action": {
+    "default_icon": "icon/48.png",
+    "default_popup": "src/popup.html",
+    "default_title": "Bookmark Syncer"
+  },
+  "background": {
+    "scripts": ["src/background.js"],
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "src/options.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "bookmarks",
+    "storage",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://gist.githubusercontent.com/*",
+    "https://gitee.com/*"
+  ]
+}

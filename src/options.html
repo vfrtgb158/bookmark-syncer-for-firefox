@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bookmark-syncer options</title>
+  <link rel="stylesheet" href="./ui.css">
+  <link rel="stylesheet" href="./options.css">
+</head>
+<body>
+  <form id="options-wrapper">
+    <div class="option">
+      <label for="">Store Service</label>
+      <input type="radio" name="store" value="github" id="github" checked="checked"><label for="github">Github</label>
+      <input type="radio" name="store" value="gitee" id="gitee"><label for="gitee">Gitee</label>
+    </div>
+    <div class="option">
+      <label for="">Access Token</label><input type="text" name="access_token">
+    </div>
+    <div class="option">
+      <label for="lang">Language</label>
+      <select id="lang" name="lang">
+        <option value="auto">跟随浏览器 / Follow browser</option>
+        <option value="zh">中文</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+    <div class="save-btn">
+      <img src="../assets/img/save.svg" alt="">
+      <span data-i18n="save">Save</span>
+    </div>
+  </form>
+  <script src="./options.js" type="module"></script>
+</body>
+</html>

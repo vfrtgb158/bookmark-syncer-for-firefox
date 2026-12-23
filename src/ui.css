@@ -1,0 +1,83 @@
+/* 通用浮层组件样式：确认框 + 轻提示（popup 与 options 共用） */
+.bs-mask {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.bs-mask[hidden] {
+  display: none;
+}
+
+.bs-dialog {
+  width: 200px;
+  padding: 14px;
+  border-radius: 4px;
+  background-color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  font-family: 'Microsoft Yahei', 'Segoe UI', sans-serif;
+}
+
+.bs-dialog-msg {
+  margin: 0 0 14px 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.bs-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.bs-action {
+  padding: 4px 12px;
+  font-size: 13px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.bs-action:hover {
+  border-color: #389e0d;
+  color: #389e0d;
+}
+
+.bs-action-primary {
+  border-color: #389e0d;
+  background-color: #389e0d;
+  color: #fff;
+}
+
+.bs-action-primary:hover {
+  opacity: 0.85;
+  color: #fff;
+}
+
+.bs-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  max-width: 220px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+  z-index: 20;
+  font-family: 'Microsoft Yahei', 'Segoe UI', sans-serif;
+}
+
+.bs-toast[hidden] {
+  display: none;
+}

@@ -1,0 +1,60 @@
+.wrapper {
+  width: 185px;
+  padding: 10px;
+  border-radius: 4px;
+  font-family: 'Microsoft Yahei', 'Segoe UI', sans-serif;
+  font-size: 14px;
+}
+
+.title {
+  font-size: 18px;
+  color: #389e0d;
+  margin: 0 0 10px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+}
+
+.title img {
+  margin-right: 5px;
+  width: 20px;
+  height: 20px;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul li {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 3px;
+}
+
+ul li span {
+  pointer-events: none;
+}
+
+ul li img {
+  display: inline-block;
+  width: 20px;
+  margin-right: 8px;
+  margin-top: 3px;
+  pointer-events: none;
+}
+
+ul li:hover {
+  color: #fff;
+  background-color: #389e0d;
+  cursor: pointer;
+}
+
+/* 图标本身是多色 svg，悬停时统一反相为白色，保持与原扩展一致的观感 */
+ul li:hover img {
+  filter: brightness(0) invert(1);
+}
