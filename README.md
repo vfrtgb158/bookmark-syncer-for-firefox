@@ -43,7 +43,7 @@ Firefox 版书签同步扩展：把书签栏备份/同步到 GitHub Gist 或 Git
 ## 安装
 
 ### 正式版
-直接到扩展商店安装或下载本项目都本地后安装
+直接到扩展商店安装或下载本项目到本地后安装
 
 ### 开发版
 1. 打开 Firefox，地址栏输入 `about:debugging#/runtime/this-firefox`
@@ -73,6 +73,22 @@ Firefox 版书签同步扩展：把书签栏备份/同步到 GitHub Gist 或 Git
 | `storage`                                                                               | 保存配置与 Gist 缓存（`storage.sync`，可跨设备） |
 | `notifications`                                                                         | popup 关闭时反馈同步结果                    |
 | `https://api.github.com/*`、`https://gist.githubusercontent.com/*`、`https://gitee.com/*` | 读写 Gist                            |
+
+## 数据与隐私
+
+本扩展没有自建服务端，也不做任何统计或数据上报。为满足 AMO 对 MV3 扩展的要求，`manifest.json` 中声明了：
+
+```json
+"data_collection_permissions": {
+  "required": ["bookmarksInfo", "authenticationInfo"]
+}
+```
+
+对应的事实是：
+
+- **书签数据**（`bookmarksInfo`）：只有当你点击「同步书签到远端」时，书签栏内容才会被上传到你自己的 GitHub / Gitee Gist（私有 Gist）；
+- **鉴权信息**（`authenticationInfo`）：你填写的 Access Token 保存在浏览器本地（`storage.sync`，用于跨设备同步配置），仅用于调用你选择的 Gist 服务；
+- 除上述之外，扩展不会读取、收集或传输任何其他数据。
 
 ## 已知限制
 
